@@ -1,0 +1,8 @@
+# This repo IS ~/.config/fastfetch — only config.jsonc, logo.sh,
+# README.md, and .gitignore itself are meant to be tracked.
+# Everything else in this folder stays local and untracked.
+*
+!config.jsonc
+!logo.sh
+!README.md
+!.gitignore
