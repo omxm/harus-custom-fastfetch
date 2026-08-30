@@ -6,4 +6,7 @@
 !logo.sh
 !README.md
 !.gitignore
-!assets
+
+!/assets
+!/assets/**
+
