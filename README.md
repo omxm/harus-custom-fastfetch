@@ -7,6 +7,13 @@ The main thing this config does differently: the logo isn't a static ASCII file 
 <!-- Add a screenshot here once you drop one in an assets/ folder:
 ![screenshot](assets/screenshot.png) -->
 
+## Example
+![examples](assets/1.png)
+![examples](assets/2.png)
+![examples](assets/3.png)
+![examples](assets/4.png)
+
+
 ## Why
 
 I wanted my terminal fetch to look like it belongs with the rest of my setup — same palette as btop, same palette as the cava visualizer — instead of being the one static, off-color thing on the screen every time I switched themes.
